@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  />
+  <title>Landscape Coin Runner</title>
+
+  <!-- CSS will be added later -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark">
+
+  <!-- =====================
+       ROTATE SCREEN (PORTRAIT ONLY)
+  ====================== -->
+  <div id="rotateScreen">
+    <h2>Rotate Your Phone</h2>
+    <p>This game works in landscape mode only</p>
+  </div>
+
+  <!-- =====================
+       START SCREEN (LANDSCAPE)
+  ====================== -->
+  <div id="startScreen">
+    <h1>Coin Runner</h1>
+    <p>Jump on platforms and collect coins</p>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <!-- =====================
+       HUD (COIN SCORE)
+  ====================== -->
+ 
+<div id="hud">
+  <span id="coinScore">Coins: 0</span>
+  <button id="muteBtn">🔊</button>
+</div>
+
+  <!-- =====================
+       GAME CANVAS
+  ====================== -->
+  <canvas id="game"></canvas>
+
+  <!-- =====================
+       GAME OVER SCREEN
+  ====================== -->
+  <div id="gameOver">
+    <h2>Game Over</h2>
+    <p id="finalCoins">Coins Collected: 0</p>
+    <button id="restartBtn">Restart</button>
+  </div>
+
+  <!-- JS will be added later -->
+  <script src="game.js"></script>
+</body>
+</html>
